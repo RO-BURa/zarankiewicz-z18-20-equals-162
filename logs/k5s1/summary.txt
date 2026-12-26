@@ -1,0 +1,7 @@
+t=4 272s hard=988 sol=0 excluded 1184 cores 0 profiles 173 excluded 1184 cores 0 profiles 159 excluded 1184 cores 0 profiles 164 excluded 1184 cores 0 profiles 169 
+t=5 1643s hard=5852 sol=0 excluded 2549 cores 0 profiles 798 excluded 2548 cores 0 profiles 772 excluded 2548 cores 0 profiles 789 excluded 2548 cores 0 profiles 781 
+t=6 9536s hard=26255 sol=0 excluded 18305 cores 16 profiles 22008 excluded 18304 cores 0 profiles 22083 excluded 18304 cores 0 profiles 22156 excluded 18304 cores 0 profiles 21993 
+t=7 1127s hard=72 sol=0 excluded 42619 cores 785702 profiles 125521 excluded 42619 cores 833723 profiles 125485 excluded 42619 cores 644575 profiles 125497 excluded 42619 cores 1129574 profiles 125442 
+t=8 287s hard=98 sol=0 excluded 36818 cores 6974874 profiles 177660 excluded 36817 cores 7023099 profiles 177655 excluded 36817 cores 7266629 profiles 177716 excluded 36817 cores 7413357 profiles 177454 
+t=9 1s hard=0 sol=0 excluded 605 cores 4 profiles 3619 excluded 605 cores 4 profiles 3621 excluded 604 cores 21 profiles 3609 excluded 604 cores 21 profiles 3609 
+done

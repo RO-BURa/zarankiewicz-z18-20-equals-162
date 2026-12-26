@@ -1,0 +1,40 @@
+CHECKS (z(18,20;3,3): is there an 18x20 K_{3,3}-free 0/1 matrix with 163 ones?)
+Each line: what was checked -> result.
+
+Reproduction / controls
+- Davies' k = 10 run reproduced with the compiled tools: 410,481 projections, 52 completed cores -> PASS (matches his log)
+- SAT model asked for weight 162 finds the known 162-one matrix; decoded matrix has 0 all-ones 3x3 submatrices -> PASS
+- lrat-check on a deliberately corrupted LRAT proof reports NOT VERIFIED -> PASS (checker is not vacuous)
+- Every catalogue was fully processed: per-worker "excluded" counters sum to the catalogue size
+  (k3: t7 170,476; t8 1,677,574; t9 1,075,723. k2: t8 147,269; t9 1,075,723) -> PASS
+
+Case results (no projection left undecided, no completion found)
+- k = 6 (alpha 1, P>=12, t=3..10): 410,481 projections; 763 decided by SAT, every LRAT proof verified -> EXCLUDED
+- k = 5 (alpha 2, P>=19, t=6..9): 2,931,357 projections -> EXCLUDED
+- k = 4 (alpha 2, P>=19, t=6..9): 2,931,357 projections; 9 decided by SAT (LRAT verified) -> EXCLUDED
+- k = 3 (alpha 2, P>=19, t=7..9): 2,923,773 projections -> EXCLUDED
+    t7: 15,726 hard at 1 s -> 236 at 60 s -> 0 at 1800 s
+    t8: 37,128 hard at 1 s -> 22 at 60 s CPU -> 0 at 1800 s CPU
+    t9: 0 hard at 1 s CPU
+- k = 2 (alpha 3, P>=28, t=8..9): 1,222,992 projections -> EXCLUDED
+    t8: 5,066 hard at 1 s -> 693 at 60 s -> 0 at 1800 s CPU; t9: 10 hard -> 0 at 60 s
+
+Run-integrity notes
+- A stray duplicate of the k=3 t9 sweep was started by an old queue and stopped after ~10 minutes; the input
+  files were re-split identically and the surviving run's processed count equals the catalogue size -> OK
+- Time limits: early passes used wall-clock limits, later passes CPU-time limits; a limit only decides
+  whether a projection is re-run, never whether it is excluded -> no effect on correctness
+
+Conclusion
+- All k = 2..6 excluded; with Davies' exclusion of k = 0, 1, 7..10 no 163-one matrix exists, so
+  z(18,20;3,3) = 162 (conditional on the cited inputs below)
+
+Not checked here (cited inputs)
+- Davies: 162 <= z(18,20;3,3) <= 163; exclusion of k = 0, 1, 7..10; core rows have degree <= 9 (ten-row lemma)
+- Known values z(18,19)=156, z(17,19)<=150, z(17,18)=143, z(14,17)=118, z(18,9)<=85 used as lemmas
+
+Kind of evidence
+- C++ enumeration (Davies' marked_core.cpp + a time limit) is a replayable computation, not a certificate.
+- Only the SAT-decided projections carry checked LRAT certificates.
+
+Calculations and the writing of this document used an AI Assistant.

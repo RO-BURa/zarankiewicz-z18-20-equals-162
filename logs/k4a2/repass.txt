@@ -1,0 +1,6 @@
+t=9 lim=60 in=3 residual=0 sol=0 excluded 1 cores 0 profiles 6 excluded 1 cores 0 profiles 6 excluded 1 cores 0 profiles 6 excluded 0 cores 0 profiles 0 
+t=6 lim=60 in=109 residual=44 sol=0 excluded 28 cores 0 profiles 19 excluded 27 cores 0 profiles 13 excluded 27 cores 0 profiles 17 excluded 27 cores 0 profiles 16 
+t=8 lim=60 in=955 residual=0 sol=0 excluded 239 cores 80880 profiles 605 excluded 239 cores 100371 profiles 605 excluded 239 cores 69915 profiles 620 excluded 238 cores 86793 profiles 621 
+t=6b lim=1800 in=44 residual=0 sol=0 excluded 11 cores 0 profiles 11 excluded 11 cores 0 profiles 11 excluded 11 cores 0 profiles 11 excluded 11 cores 0 profiles 11 
+t=7 lim=60 in=8480 residual=8 sol=0 excluded 2120 cores 138 profiles 3961 excluded 2120 cores 206 profiles 3941 excluded 2120 cores 250 profiles 3927 excluded 2120 cores 313 profiles 3951 
+t=7b lim=1800 in=8 residual=0 sol=0 excluded 2 cores 0 profiles 3 excluded 2 cores 0 profiles 4 excluded 2 cores 36 profiles 3 excluded 2 cores 10 profiles 3 

@@ -1,0 +1,9 @@
+t=3 0s excluded 299 cores 0 profiles 88 excluded 299 cores 0 profiles 85 excluded 298 cores 0 profiles 84 excluded 298 cores 0 profiles 76 
+t=4 0s excluded 1184 cores 0 profiles 576 excluded 1184 cores 0 profiles 660 excluded 1184 cores 0 profiles 625 excluded 1184 cores 0 profiles 659 
+t=5 1s excluded 2549 cores 0 profiles 2026 excluded 2548 cores 0 profiles 1790 excluded 2548 cores 0 profiles 1739 excluded 2548 cores 0 profiles 1729 
+t=6 2s excluded 18305 cores 8 profiles 12921 excluded 18304 cores 40 profiles 13144 excluded 18304 cores 0 profiles 12587 excluded 18304 cores 4 profiles 13073 
+t=7 4s excluded 42619 cores 0 profiles 8134 excluded 42619 cores 0 profiles 7958 excluded 42619 cores 0 profiles 7913 excluded 42619 cores 0 profiles 8267 
+t=8 3s excluded 36818 cores 0 profiles 898 excluded 36817 cores 0 profiles 904 excluded 36817 cores 0 profiles 900 excluded 36817 cores 0 profiles 916 
+t=9 0s excluded 605 cores 0 profiles 0 excluded 605 cores 0 profiles 0 excluded 604 cores 0 profiles 0 excluded 604 cores 0 profiles 0 
+t=10 0s excluded 245 cores 0 profiles 0 excluded 245 cores 0 profiles 0 excluded 244 cores 0 profiles 0 excluded 244 cores 0 profiles 0 
+done

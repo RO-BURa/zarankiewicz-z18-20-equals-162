@@ -1,0 +1,2 @@
+t=5 cat=p5.txt 1793s hard=6774 sol=0 excluded 2549 cores 0 profiles 346 excluded 2548 cores 0 profiles 345 excluded 2548 cores 0 profiles 334 excluded 2548 cores 0 profiles 341 
+t=6 cat=p6.txt 16206s hard=60595 sol=0 excluded 18305 cores 0 profiles 2714 excluded 18304 cores 0 profiles 2771 excluded 18304 cores 0 profiles 2735 excluded 18304 cores 0 profiles 2717 

@@ -1,0 +1,5 @@
+t=6 cat=a6_49.txt 786s hard=2139 sol=0 excluded 1896 cores 0 profiles 1321 excluded 1896 cores 0 profiles 1285 excluded 1896 cores 0 profiles 1338 excluded 1896 cores 0 profiles 1287 
+t=7 cat=p7.txt 1092s hard=64 sol=0 excluded 42619 cores 219207 profiles 125527 excluded 42619 cores 129293 profiles 125484 excluded 42619 cores 108331 profiles 125509 excluded 42619 cores 160387 profiles 125441 
+t=8 cat=a8_59.txt 14163s hard=95 sol=0 excluded 419394 cores 7749187 profiles 2468560 excluded 419394 cores 7934343 profiles 2468644 excluded 419393 cores 8071327 profiles 2468314 excluded 419393 cores 8669269 profiles 2468319 
+t=9 cat=n9_64.txt 626s hard=0 sol=0 excluded 268931 cores 99 profiles 2461737 excluded 268931 cores 278 profiles 2461931 excluded 268931 cores 355 profiles 2461483 excluded 268930 cores 378 profiles 2462308 
+done

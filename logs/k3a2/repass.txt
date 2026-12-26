@@ -1,0 +1,5 @@
+t=7 lim=60 in=15726 residual=236 sol=0 excluded 3932 cores 0 profiles 3876 excluded 3932 cores 0 profiles 3874 excluded 3931 cores 0 profiles 3869 excluded 3931 cores 0 profiles 3871 
+t=7b lim=1800 in=236 residual=0 sol=0 excluded 59 cores 0 profiles 59 excluded 59 cores 0 profiles 59 excluded 59 cores 0 profiles 59 excluded 59 cores 0 profiles 59 
+t=9 lim=60 in=0 residual=0 sol=0 excluded 0 cores 0 profiles 0 excluded 0 cores 0 profiles 0 excluded 0 cores 0 profiles 0 excluded 0 cores 0 profiles 0 
+t=8 lim=60 in=37128 residual=22 sol=0 excluded 9282 cores 793 profiles 17455 excluded 9282 cores 786 profiles 17386 excluded 9282 cores 945 profiles 17445 excluded 9282 cores 1106 profiles 17409 
+t=8c lim=1800 in=22 (distinct residual of the 60 s pass) residual=0 sol=0 (runs in t8c/; one projection run separately as last2.in -> excluded). Note: chain11 re-queued the same lines repeatedly because read strips the trailing space; 353 runs cover 21 of the 22, last one run by hand.

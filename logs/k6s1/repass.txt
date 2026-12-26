@@ -1,0 +1,3 @@
+t=6 lim=60 in=218 residual=0 sol=0 excluded 55 cores 2338 profiles 159 excluded 55 cores 823 profiles 158 excluded 54 cores 74228 profiles 158 excluded 54 cores 9106 profiles 156 
+t=5 lim=60 in=1830 residual=48 sol=0 excluded 458 cores 38 profiles 818 excluded 458 cores 0 profiles 819 excluded 457 cores 0 profiles 835 excluded 457 cores 0 profiles 827 
+t=5b lim=1800 in=48 residual=0 sol=0 excluded 12 cores 0 profiles 24 excluded 12 cores 28 profiles 24 excluded 12 cores 287 profiles 22 excluded 12 cores 48 profiles 24 

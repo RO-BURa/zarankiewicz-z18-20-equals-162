@@ -1,0 +1,9 @@
+t=4 220s hard=748 sol=0 excluded 1184 cores 0 profiles 391 excluded 1184 cores 0 profiles 393 excluded 1184 cores 0 profiles 365 excluded 1184 cores 0 profiles 388 
+t=5 709s hard=1830 sol=0 excluded 2549 cores 0 profiles 2996 excluded 2548 cores 0 profiles 3059 excluded 2548 cores 0 profiles 3035 excluded 2548 cores 0 profiles 3050 
+t=6 971s hard=218 sol=0 excluded 18305 cores 12306 profiles 50259 excluded 18304 cores 18254 profiles 50219 excluded 18304 cores 33196 profiles 50294 excluded 18304 cores 24013 profiles 50268 
+t=7 421s hard=1 sol=0 excluded 42619 cores 57628 profiles 191848 excluded 42619 cores 183207 profiles 191691 excluded 42619 cores 299655 profiles 191685 excluded 42619 cores 176612 profiles 191673 
+t=8 142s hard=4 sol=0 excluded 36818 cores 351986 profiles 215116 excluded 36817 cores 467112 profiles 215129 excluded 36817 cores 384155 profiles 215174 excluded 36817 cores 382028 profiles 215009 
+t=9 0s hard=0 sol=0 excluded 605 cores 0 profiles 4677 excluded 605 cores 0 profiles 4684 excluded 604 cores 0 profiles 4660 excluded 604 cores 0 profiles 4664 
+t=10 1s hard=0 sol=0 excluded 245 cores 0 profiles 0 excluded 245 cores 0 profiles 0 excluded 244 cores 0 profiles 0 excluded 244 cores 0 profiles 0 
+done
+t=3 cat=p3.txt hard=0 excluded 1194 cores 0 profiles 0
